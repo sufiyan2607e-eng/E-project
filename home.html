@@ -12,7 +12,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/hero.css" />
-
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -21,28 +20,67 @@
 <header class="header" id="header">
   <a href="index.html" class="logo"><img src="./images/logo/white-logo.png" alt="Alberto"></a>
 
-  <nav class="nav-links">
+<nav class="nav-links">
     <a href="home.html">Home</a>
-    <a href="#">Watches</a>
+
+    <div class="dropdown">
+        <a href="#" class="dropdown-toggle">Watches</a>
+
+        <div class="dropdown-menu">
+            <a href="#">Rolex</a>
+            <a href="#">Bulova</a>
+            <a href="#">Citizen</a>
+            <a href="#">Michael Kors</a>
+            <a href="#">Couple Collection</a>
+        </div>
+    </div>
+
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
-  </nav>
+</nav>
 
-  <div class="header-actions">
-    <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
-    <button class="icon-btn cart" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
-    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></button>
-  </div>
+<div class="header-actions">
+    <button class="icon-btn" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+    <button class="icon-btn cart" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">
+        <i class="fa-solid fa-bars-staggered"></i>
+    </button>
+</div>
 </header>
 
 <!-- Side menu (phone / tablet) -->
 <div class="overlay" id="overlay"></div>
+
 <nav class="side-menu" id="sideMenu">
-  <button class="close-btn" id="closeMenu" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
-  <a href="#">Home</a>
-  <a href="#">Watches</a>
-  <a href="#">Contact</a>
+    <button class="close-btn" id="closeMenu" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <a href="#">Home</a>
+
+    <div class="dropdown">
+        <a href="#" class="dropdown-toggle">Watches</a>
+
+        <div class="dropdown-menu">
+            <a href="#">Rolex</a>
+            <a href="#">Bulova</a>
+            <a href="#">Citizen</a>
+            <a href="#">Michael Kors</a>
+            <a href="#">Couple Collection</a>
+        </div>
+    </div>
+
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
 </nav>
+
 
 <!-- ============ HERO SLIDER ============ -->
 <!-- <section class="hero slider" data-slider data-autoplay="4500"> -->
@@ -188,16 +226,16 @@
     <div class="f-brand">
       <a href="index.html" class="logo light"><img src="./images/logo/white-logo.png" alt="Alberto" style="height: 100px;"></a>
       <p class="tagline">Elevate your style with grace</p>
-      <p>Address: Office # 301, Vital Tower, Precinct 10-A, Bahria Town, Karachi</p>
+      <p>Address: Office # 2 saddar, karachi</p>
       <p>Email: help.alberto@gmail.com</p>
-      <p>Phone: (+92) 323 8296970</p>
+      <p>Phone: (+92) 300 0000000</p>
     </div>
     <div class="f-col">
       <h6>Quick Links</h6>
       <a href="#">Watches</a>
-      <a href="#">Home</a>
-      <a href="#">About Us</a>
-      <a href="#">Contact</a>
+      <a href="./home.html">Home</a>
+      <a href="./about.html">About Us</a>
+      <a href="./contact.html">Contact</a>
     </div>
     <div class="f-col">
       <h6>INFORMATION</h6>
