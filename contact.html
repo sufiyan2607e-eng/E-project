@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us – Alberto Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a href="home.html" class="logo"><img src="./images/logo/white-logo.png" alt="Alberto"></a>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="#">Watches</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn cart" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></button>
+  </div>
+</header>
+
+<!-- Side menu (phone / tablet) -->
+<div class="overlay" id="overlay"></div>
+<nav class="side-menu" id="sideMenu">
+  <button class="close-btn" id="closeMenu" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="home.html">Home</a>
+  <a href="#">Watches</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<!-- ============ PAGE TITLE ============ -->
+<section class="page-hero">
+  <div class="crumbs"><a href="home.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>Contact Us</span></div>
+  <h1>Contact Us</h1>
+  <p>Send us a message and we will get back to you soon.</p>
+  <span class="line"></span>
+</section>
+
+<!-- ============ FORM (center) ============ -->
+<section class="wrap">
+  <div class="form-card panel">
+    <div class="form-head">
+      <span class="eyebrow">Send a message</span>
+      <h2 class="h2">We would love to hear from you</h2>
+    </div>
+    <!-- set the action to your form handler (Formspree, PHP, etc.) -->
+    <form action="#" method="post">
+      <div class="form-grid">
+        <div class="field"><label for="cName">Full name *</label><input id="cName" name="name" type="text" placeholder="Your name" autocomplete="name" required minlength="2"></div>
+        <div class="field"><label for="cEmail">Email *</label><input id="cEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="field"><label for="cPhone">Phone</label><input id="cPhone" name="phone" type="tel" placeholder="03xx xxxxxxx" autocomplete="tel"></div>
+        <div class="field"><label for="cSubject">Subject</label>
+          <select id="cSubject" name="subject">
+            <option>Order help</option>
+            <option>Product question</option>
+            <option>Returns &amp; refunds</option>
+            <option>Other</option>
+          </select></div>
+        <div class="field full"><label for="cMsg">Message *</label><textarea id="cMsg" name="message" placeholder="How can we help?" required minlength="5"></textarea></div>
+      </div>
+      <button type="submit" class="send-btn">Send message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ CONTACT INFO (below, before the footer) ============ -->
+<section class="wrap block" style="margin-top: 10%;">
+  <div class="info-row">
+    <div class="info-card panel"><i class="fa-solid fa-location-dot"></i><h3>Address</h3><p>Office # 301, Vital Tower, Precinct 10-A, Bahria Town, Karachi</p></div>
+    <div class="info-card panel"><i class="fa-regular fa-envelope"></i><h3>Email</h3><a href="mailto:help.alberto@gmail.com">help.alberto@gmail.com</a></div>
+    <div class="info-card panel"><i class="fa-solid fa-phone"></i><h3>Phone</h3><a href="tel:+923238296970">(+92) 323 8296970</a></div>
+    <div class="info-card panel"><i class="fa-regular fa-clock"></i><h3>Opening hours</h3><p>Mon – Sat: 10:00 AM – 8:00 PM</p></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="f-brand">
+      <a href="home.html" class="logo light"><img src="./images/logo/white-logo.png" alt="Alberto" style="height: 100px;"></a>
+      <p class="tagline">Elevate your style with grace</p>
+      <p>Address: Office # 301, Vital Tower, Precinct 10-A, Bahria Town, Karachi</p>
+      <p>Email: help.alberto@gmail.com</p>
+      <p>Phone: (+92) 323 8296970</p>
+    </div>
+    <div class="f-col">
+      <h6>CATEGORIES</h6>
+      <a href="#">Watches</a><a href="#">Perfumes</a>
+    </div>
+    <div class="f-col">
+      <h6>INFORMATION</h6>
+      <a href="#">Shipping Policy</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Refund Policy</a><a href="contact.html">Contact Information</a>
+    </div>
+    <div class="f-col">
+      <h6>NEWSLETTER</h6>
+      <p class="nl-text">Join 40,000+ Subscribers and get a new discount coupon</p>
+      <form class="nl-form" id="nlForm">
+        <input type="email" placeholder="Enter your email..." required>
+        <button type="submit" aria-label="Subscribe"><i class="fa-regular fa-paper-plane"></i></button>
+      </form>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© Copyright 2026 | <span>Alberto.pk</span> Designed &amp; Developed By Sufyan</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<!-- your existing site script (menu, back-to-top, newsletter) -->
+<script src="js/script.js"></script>
+</body>
+</html>

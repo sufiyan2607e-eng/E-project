@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alberto Clock – Elevate your style with grace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/hero.css" />
+
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a href="index.html" class="logo"><img src="./images/logo/white-logo.png" alt="Alberto"></a>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="#">Watches</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn cart" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></button>
+  </div>
+</header>
+
+<!-- Side menu (phone / tablet) -->
+<div class="overlay" id="overlay"></div>
+<nav class="side-menu" id="sideMenu">
+  <button class="close-btn" id="closeMenu" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#">Home</a>
+  <a href="#">Watches</a>
+  <a href="#">Contact</a>
+</nav>
+
+<!-- ============ HERO SLIDER ============ -->
+<!-- <section class="hero slider" data-slider data-autoplay="4500"> -->
+  <div id="loader" style="background-color: rgb(0, 0, 0);"><div class="spinner" style="color: white;"></div><p id="loader-text" style="color: white;">0%</p></div>
+
+<main id="scroll-section">
+    <div class="sticky">
+      <canvas id="canvas"></canvas>
+
+      <svg id="lines">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0 0L10 5L0 10z" fill="rgba(255,255,255,.85)"/>
+          </marker>
+        </defs>
+      </svg>
+      <div id="callouts"></div>
+
+      <div class="text left" data-center="0" data-range="0.10">
+        <h1>Time, engineered.</h1>
+        <p>A watch built from dozens of precise parts. Scroll to see inside.</p>
+      </div>
+      <div class="text right" data-center="0.25" data-range="0.09">
+        <h2>Every part has a place.</h2>
+        <p>The case opens and the movement begins to separate.</p>
+      </div>
+      <div class="text left" data-center="0.52" data-range="0.09">
+        <h2>Precision you can see.</h2>
+        <p>Fully exploded: dial, movement and case laid out in the open.</p>
+      </div>
+      <div class="text right" data-center="0.93" data-range="0.12" data-hold="true">
+        <h2>Alberto Watch.</h2>
+        <p>Everything comes back together, ready for your wrist.</p>
+      </div>
+    </div>
+  </main>
+
+<!-- </section> -->
+<!-- <div class="dots hero-dots" data-dots-for="0"></div> -->
+
+<!-- ============ BRANDS ============ -->
+<section class="brands">
+  <div class="brands-track">
+    <div class="brand"><img src="./images/category/bulovaa.jpg" alt="Bulova"></div>
+    <div class="brand"><img src="./images/category/citizeeen.jpg" alt="Citizen"></div>
+    <div class="brand"><img src="./images/category/rolex.jpg" alt="Rolex"></div>
+    <div class="brand"><img src="./images/category/Michael Kors.jpg" alt="Michael Kors"></div>
+    <!-- duplicate for seamless loop -->
+    <div class="brand"><img src="./images/category/bulovaa.jpg" alt="Bulova"></div>
+    <div class="brand"><img src="./images/category/citizeeen.jpg" alt="Citizen"></div>
+    <div class="brand"><img src="./images/category/rolex.jpg" alt="Rolex"></div>
+    <div class="brand"><img src="./images/category/Michael Kors.jpg" alt="Michael Kors"></div>
+    <div class="brand"><img src="./images/category/bulovaa.jpg" alt="Bulova"></div>
+    <div class="brand"><img src="./images/category/citizeeen.jpg" alt="Citizen"></div>
+    <div class="brand"><img src="./images/category/rolex.jpg" alt="Rolex"></div>
+    <div class="brand"><img src="./images/category/Michael Kors.jpg" alt="Michael Kors"></div>
+    <div class="brand"><img src="./images/category/bulovaa.jpg" alt="Bulova"></div>
+    <div class="brand"><img src="./images/category/citizeeen.jpg" alt="Citizen"></div>
+    <div class="brand"><img src="./images/category/rolex.jpg" alt="Rolex"></div>
+    <div class="brand"><img src="./images/category/Michael Kors.jpg" alt="Michael Kors"></div>
+  </div>
+</section>
+
+<!-- ============ OFFER / WATCHES ============ -->
+<section class="offer">
+  <div class="container">
+    <div class="offer-head">
+      <h3 class="offer-title"><i class="fa-solid fa-caret-right"></i> BUY ANY 3 &amp; GET 10% OFF</h3>
+      <div class="timer-wrap">
+        <div class="timer-text"><strong>HUNGRY UP !</strong><span>Offer end in :</span></div>
+        <div class="timer">
+          <span class="t-box"><b id="tD">00</b>d</span>
+          <span class="t-box"><b id="tH">00</b>h</span>
+          <span class="t-box"><b id="tM">00</b>m</span>
+          <span class="t-box"><b id="tS">00</b>s</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card reveal">
+        <a href="#" class="img-box"><span class="sale">Sale</span><img src="./images/products/img-1.jpg" alt="Watch 1"></a>
+        <div class="info"><h4>Oyster Perpetual Datejust - Premium Watch - Black</h4>
+        <p class="price">Rs.3,500.00 <del>Rs.4,599.00</del></p></div>
+        <button class="add-btn">Add to cart</button>
+      </article>
+      <article class="card reveal d1">
+        <a href="#" class="img-box"><span class="sale">Sale</span><img src="./images/products/OIP.webp" alt="Watch 2"></a>
+        <div class="info"><h4>Oyster Perpetual Datejust - Premium Watch - Blue</h4>
+        <p class="price">Rs.3,500.00 <del>Rs.4,599.00</del></p></div>
+        <button class="add-btn">Add to cart</button>
+      </article>
+      <article class="card reveal d2">
+        <a href="#" class="img-box"><span class="sale">Sale</span><img src="./images/products/img-3.jpg" alt="Watch 3"></a>
+        <div class="info"><h4>RLX Luxury Explorer 16570 - Stainless Steel - Black</h4>
+        <p class="price">Rs.3,999.00 <del>Rs.4,999.00</del></p></div>
+        <button class="add-btn">Add to cart</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOR HIM / FOR HER ============ -->
+<section class="container">
+  <div class="gender-grid">
+    <a href="#" class="gender reveal"><div class="img-box"><img src="./images/for-him for-her/for-him.jpg" alt="For Him"></div>
+      <div class="gender-text"><small>WATCHES</small><h2>For Him</h2></div></a>
+    <a href="#" class="gender reveal d1"><div class="img-box"><img src="./images/for-him for-her/for-her.jpg" alt="For Her"></div>
+      <div class="gender-text"><small>WATCHES</small><h2>For Her</h2></div></a>
+  </div>
+</section>
+<section style="margin-top: 100px;">
+
+</section>
+
+<!-- ============ COUPLE COLLECTION ============ -->
+<section class="couple">
+  <div class="couple-img slider" data-slider data-autoplay="5000">
+    <div class="slide active"><img src="./images/Couple Collection/img-1.jpg" alt="Couple 1"></div>
+    <div class="slide"><img src="./images/Couple Collection/img-2.jpg" alt="Couple 2"></div>
+    <div class="slide"><img src="./images/Couple Collection/img-3.jpg" alt="Couple 3"></div>
+    <div class="dots" data-dots-for="0"></div>
+  </div>
+  <div class="couple-text reveal">
+    <small>LUXURY WATCH</small>
+    <h2>Our Couple's Collection</h2>
+    <p>Celebrate your bond with our elegant Couples Watch Collection. 💍❤️Perfectly designed for couples who love to match, cherish, and create timeless memories. A beautiful symbol of love, style, and togetherness. 🌿Because every moment is better when you spend it together.</p>
+    <a href="#" class="link-btn">DISCOVER NOW</a>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="features">
+  <div class="feature reveal"><i class="fa-solid fa-gift"></i><div><h5>Deals &amp; Discounts</h5><p>Exciting Deals &amp; Discounts</p></div></div>
+  <div class="feature reveal d1"><i class="fa-solid fa-box-open"></i><div><h5>Instant Refunds</h5><p>Return money within 30 days</p></div></div>
+  <div class="feature reveal d2"><i class="fa-solid fa-truck-fast"></i><div><h5>Fast Shipping</h5><p>All over Pakistan</p></div></div>
+  <div class="feature reveal d3"><i class="fa-solid fa-shield-halved"></i><div><h5>Wear Now</h5><p>Pay in easy ways.</p></div></div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="f-brand">
+      <a href="index.html" class="logo light"><img src="./images/logo/white-logo.png" alt="Alberto" style="height: 100px;"></a>
+      <p class="tagline">Elevate your style with grace</p>
+      <p>Address: Office # 301, Vital Tower, Precinct 10-A, Bahria Town, Karachi</p>
+      <p>Email: help.alberto@gmail.com</p>
+      <p>Phone: (+92) 323 8296970</p>
+    </div>
+    <div class="f-col">
+      <h6>Quick Links</h6>
+      <a href="#">Watches</a>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="f-col">
+      <h6>INFORMATION</h6>
+      <a href="./shipping-policy.html">Shipping Policy</a>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <a href="./terms-of-service.html">Terms of Service</a>
+      <a href="./refund-policy.html">Refund Policy</a>
+      <a href="./contact-information.html">Contact Information</a>
+    </div>
+    <div class="f-col">
+      <h6>NEWSLETTER</h6>
+      <p class="nl-text">Join 40,000+ Subscribers and get a new discount coupon</p>
+      <form class="nl-form" id="nlForm">
+        <input type="email" placeholder="Enter your email..." required>
+        <button type="submit" aria-label="Subscribe"><i class="fa-regular fa-paper-plane"></i></button>
+      </form>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© Copyright 2026 | <span>Alberto.pk</span> Designed &amp; Developed By Sufyan</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="./js/script.js"></script>
+<script src="./js/frames.js"></script>
+<script src="./js/hero.js"></script>
+</body>
+</html>

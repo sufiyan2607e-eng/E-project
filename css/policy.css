@@ -1,0 +1,194 @@
+
+    .panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--line);
+    box-shadow: var(--glass-shadow);
+    border-radius: 30px;
+}
+
+.wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ---------- Page hero ---------- */
+.page-hero {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 90px 16px 56px;
+    text-align: center;
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    top: 0;
+    width: min(700px, 100%);
+    height: 320px;
+    transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(215, 220, 232, .12), transparent);
+    pointer-events: none;
+}
+
+.crumbs {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 12px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.crumbs a:hover {
+    color: #fff;
+}
+
+.crumbs i {
+    font-size: 8px;
+}
+
+.crumbs span {
+    color: #fff;
+}
+
+.page-hero h1 {
+    font-family: var(--font-head);
+    font-size: clamp(46px, 7vw, 92px);
+    font-weight: 500;
+    line-height: 1;
+    color: #fff;
+}
+
+.page-hero p {
+    max-width: 560px;
+    margin: 22px auto 0;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.page-hero .line {
+    display: block;
+    width: 80px;
+    height: 1px;
+    margin: 30px auto 0;
+    background: var(--accent);
+}
+
+/* ---------- Policy text ---------- */
+.policy {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 56px 56px 40px;
+    counter-reset: sec;
+}
+
+.policy .updated {
+    display: block;
+    margin-bottom: 30px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    font-size: 12px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.policy section {
+    margin-bottom: 38px;
+}
+
+.policy h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 14px;
+    font-family: var(--font-head);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.policy h2::before {
+    counter-increment: sec;
+    content: counter(sec, decimal-leading-zero);
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: .12em;
+    color: var(--accent);
+}
+
+.policy p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.policy p + p,
+.policy p + ul,
+.policy ul + p {
+    margin-top: 14px;
+}
+
+.policy ul {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.policy li {
+    position: relative;
+    padding-left: 22px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.policy li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.policy li strong {
+    color: #fff;
+    font-weight: 500;
+}
+
+.policy a {
+    color: #fff;
+    border-bottom: 1px solid rgba(200, 169, 107, .5);
+    transition: color .3s, border-color .3s;
+}
+
+.policy a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+    .page-hero {
+        padding: 60px 16px 40px;
+    }
+
+    .policy {
+        padding: 34px 22px 18px;
+    }
+
+    .policy h2 {
+        font-size: 26px;
+    }
+}
