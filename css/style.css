@@ -35,15 +35,14 @@ html {
 }
 
 html body {
-    top: var(--nav-space);
-    height: calc(100vh - var(--nav-space));
     font-family: var(--font-body);
     color: var(--soft);
     background: #050506;
-    overflow-x: hidden;
+    overflow-x: clip; /* hidden ki jagah clip */
     line-height: 1.6;
     isolation: isolate;
     letter-spacing: 0;
+    min-height: 100vh; /* height ki jagah min-height */
 }
 
 /* soft gray glow behind the glass, so the blur has something to show */
@@ -1344,8 +1343,7 @@ html body .text h2 {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .brands-track {
-        animation: none;
-    }
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
 }
